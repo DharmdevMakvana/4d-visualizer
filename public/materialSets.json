@@ -1,0 +1,15 @@
+{
+  "floor": [
+    "Tiles055",
+    "Tiles075",
+    "Tiles079",
+    "WoodFloor052",
+    "Marble014",
+    "Travertine004",
+    "Marble018",
+    "Fabric022",
+    "carving"
+  ],
+  "wall": ["Bricks059", "Bricks060", "Bricks066", "Marble014", "Travertine004","carving"],
+  "table": ["Marble013", "Marble014", "Onyx003", "Onyx004", "Travertine004","carving"]
+}

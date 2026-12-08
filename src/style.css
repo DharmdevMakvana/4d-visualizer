@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.p-colorpicker-panel {
+  z-index: 1000 !important;
+}
+
+.p-slider {
+  background: #c7c7c7 !important;
+}
+
+.p-slider-range {
+  background: #484848 !important;
+}

@@ -1,0 +1,22 @@
+{
+  "rooms": [
+    {
+      "id": "living-room",
+      "label": "Living Room",
+      "category": "Living Room",
+      "preview": "rooms/living-room/_Background.jpg"
+    },
+    {
+      "id": "living-room-2",
+      "label": "Living Room 2",
+      "category": "Living Room",
+      "preview": "rooms/living-room-2/_Baked1.jpg"
+    },
+	{
+      "id": "trialroom",
+      "label": "trialroom",
+      "category": "trialroom",
+      "preview": "rooms/trialroom/_Baked1.png"
+    }
+  ]
+}

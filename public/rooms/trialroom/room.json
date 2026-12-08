@@ -1,0 +1,112 @@
+{
+  "name": "trialroom",
+
+  "directory": "rooms/trialroom",
+
+  "model": "living new5.glb",
+
+  "renderer": {
+    "toneMapping": 2,
+    "toneMappingExposure": 0.4,
+    "background": "#f8f5f2"
+  },
+
+  "camera": {
+    "position": [-0.05, 1.3, 0.01],
+    "target": [0, 0, 0],
+    "limits": {
+      "x": [-10, 10],
+      "y": [0.05, 2.5],
+      "z": [-10, 10]
+    },
+    "controls": {
+      "panSpeed": 1.6,
+      "rotateSpeed": 0.4,
+      "zoomSpeed": 3
+    }
+  },
+
+  "lights": {
+    "envmap": {
+      "paths": [
+        "envmap/px.png",
+        "envmap/nx.png",
+        "envmap/py.png",
+        "envmap/ny.png",
+        "envmap/pz.png",
+        "envmap/nz.png"
+      ],
+      "intensity": 0.4
+    },
+
+    "lightMaps": {
+      "1": "_LightMap1.png",
+      "2": "_LightMap2.png"
+    },
+
+    "lightMapIntensity": 5,
+
+    "ambientLights": [{ "color": "#ffffff", "intensity": 0.2 }],
+
+    "directionalLights": [
+      {
+        "color": "#ffffff",
+        "intensity": 0.2,
+        "position": [8, 1, 0],
+        "target": [0, 0, 0]
+      }
+    ]
+  },
+
+  "staticObjects": {
+    "_Baked1": { "texture": "_Baked1.png" },
+    "_Baked2": { "texture": "_Baked2.png" },
+    "_Baked3_1": { "texture": "_Baked3.png" },
+    "_Baked3_2": { "texture": "_Baked3.png" }
+  },
+
+  "reflectiveSurfaces": {
+    "_Floor": {
+      "lightMap": "1",
+      "materialSet": "floor"
+    },
+    "_Wall1": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    },
+    "_Wall2": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    },
+    "_Wall3": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    },
+    "_Wall4": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    },
+    "_Wall5": {
+      "lightMap": "2",
+      "materialSet": "wall"
+    },
+    "_Wall6a": {
+      "lightMap": "2",
+      "materialSet": "wall"
+    },
+    "_Wall6b": {
+      "lightMap": "2",
+      "materialSet": "wall"
+    },
+    "_Wall6c": {
+      "lightMap": "2",
+      "materialSet": "wall"
+    }
+  },
+
+  "nonReflectiveSurfaces": {
+    "_Ceiling": {
+      "lightMap": "2"
+    }
+  }
+}

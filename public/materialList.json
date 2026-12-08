@@ -1,0 +1,145 @@
+{
+  "Bricks059": {
+    "size": [80, 80],
+    "preview": "materials/Bricks059/Bricks059.png",
+    "textures": {
+      "color": ["materials/Bricks059/Bricks059_Color.jpg"],
+      "roughness": ["materials/Bricks059/Bricks059_Roughness.jpg"],
+      "normal": ["materials/Bricks059/Bricks059_NormalGL.jpg"]
+    }
+  },
+
+  "Bricks060": {
+    "size": [80, 80],
+    "preview": "materials/Bricks060/Bricks060.png",
+    "textures": {
+      "color": ["materials/Bricks060/Bricks060_Color.jpg"],
+      "roughness": ["materials/Bricks060/Bricks060_Roughness.jpg"],
+      "normal": ["materials/Bricks060/Bricks060_NormalGL.jpg"]
+    }
+  },
+
+  "Bricks066": {
+    "size": [80, 80],
+    "preview": "materials/Bricks066/Bricks066.png",
+    "textures": {
+      "color": ["materials/Bricks066/Bricks066_Color.jpg"],
+      "roughness": ["materials/Bricks066/Bricks066_Roughness.jpg"],
+      "normal": ["materials/Bricks066/Bricks066_NormalGL.jpg"]
+    }
+  },
+
+  "Marble013": {
+    "size": [50, 50],
+    "preview": "materials/Marble013/Marble013.png",
+    "textures": {
+      "color": ["materials/Marble013/Marble013_Color.jpg"],
+      "roughness": ["materials/Marble013/Marble013_Roughness.jpg"],
+      "normal": ["materials/Marble013/Marble013_NormalGL.jpg"]
+    }
+  },
+
+  "Marble014": {
+    "size": [80, 80],
+    "preview": "materials/Marble014/Marble014.png",
+    "textures": {
+      "color": ["materials/Marble014/Marble014_Color.jpg"],
+      "roughness": ["materials/Marble014/Marble014_Roughness.jpg"],
+      "normal": ["materials/Marble014/Marble014_NormalGL.jpg"]
+    }
+  },
+
+  "Onyx003": {
+    "size": [60, 80],
+    "preview": "materials/Onyx003/Onyx003.png",
+    "textures": {
+      "color": ["materials/Onyx003/Onyx003_Color.jpg"],
+      "roughness": ["materials/Onyx003/Onyx003_Roughness.jpg"],
+      "normal": ["materials/Onyx003/Onyx003_NormalGL.jpg"]
+    }
+  },
+
+  "Onyx004": {
+    "size": [50, 80],
+    "preview": "materials/Onyx004/Onyx004.png",
+    "textures": {
+      "color": ["materials/Onyx004/Onyx004_Color.jpg"],
+      "roughness": ["materials/Onyx004/Onyx004_Roughness.jpg"],
+      "normal": ["materials/Onyx004/Onyx004_NormalGL.jpg"]
+    }
+  },
+
+  "Tiles055": {
+    "size": [60, 60],
+    "preview": "materials/Tiles055/Tiles055.png",
+    "textures": {
+      "color": ["materials/Tiles055/Tiles055_Color.jpg"],
+      "roughness": ["materials/Tiles055/Tiles055_Roughness.jpg"],
+      "normal": ["materials/Tiles055/Tiles055_NormalGL.jpg"]
+    }
+  },
+
+  "Tiles075": {
+    "size": [60, 60],
+    "preview": "materials/Tiles075/Tiles075.png",
+    "textures": {
+      "color": ["materials/Tiles075/Tiles075_Color.jpg"],
+      "roughness": ["materials/Tiles075/Tiles075_Roughness.jpg"],
+      "normal": ["materials/Tiles075/Tiles075_NormalGL.jpg"]
+    }
+  },
+
+  "Tiles079": {
+    "size": [60, 60],
+    "preview": "materials/Tiles079/Tiles079.png",
+    "textures": {
+      "color": ["materials/Tiles079/Tiles079_Color.jpg"],
+      "roughness": ["materials/Tiles079/Tiles079_Roughness.jpg"],
+      "normal": ["materials/Tiles079/Tiles079_NormalGL.jpg"]
+    }
+  },
+
+  "Travertine004": {
+    "size": [45, 30],
+    "preview": "materials/Travertine004/Travertine004.png",
+    "textures": {
+      "color": ["materials/Travertine004/Travertine004_Color.jpg"],
+      "roughness": ["materials/Travertine004/Travertine004_Roughness.jpg"],
+      "normal": ["materials/Travertine004/Travertine004_NormalGL.jpg"]
+    }
+  },
+
+  "WoodFloor052": {
+    "size": [90, 90],
+    "preview": "materials/WoodFloor052/WoodFloor052.png",
+    "textures": {
+      "color": ["materials/WoodFloor052/WoodFloor052_Color.jpg"],
+      "roughness": ["materials/WoodFloor052/WoodFloor052_Roughness.jpg"],
+      "normal": ["materials/WoodFloor052/WoodFloor052_NormalGL.jpg"]
+    }
+  },
+
+  "Fabric022": {
+    "size": [90, 90],
+    "preview": "materials/Fabric022/Fabric022.png",
+    "textures": {
+      "color": ["materials/Fabric022/Fabric022_Color.jpg"],
+      "roughness": ["materials/Fabric022/Fabric022_Roughness.jpg"],
+      "normal": ["materials/Fabric022/Fabric022_NormalGL.jpg"]
+    }
+  },
+
+  "Marble018": {
+    "size": [60, 60],
+    "preview": "materials/Marble018/Marble018.png",
+    "textures": {
+      "color": [
+        "materials/Marble018/Marble018_Color1.jpg",
+        "materials/Marble018/Marble018_Color2.jpg",
+        "materials/Marble018/Marble018_Color3.jpg",
+        "materials/Marble018/Marble018_Color4.jpg"
+      ]
+    },
+    "roughnessValue": 0
+  }
+}

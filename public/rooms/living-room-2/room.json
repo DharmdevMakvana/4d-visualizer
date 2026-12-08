@@ -1,0 +1,87 @@
+{
+  "name": "living-room-2",
+
+  "directory": "rooms/living-room-2",
+
+  "model": "model.glb",
+
+  "renderer": {
+    "toneMapping": 6,
+    "toneMappingExposure": 1.5,
+    "background": "#f8f5f2"
+  },
+
+  "camera": {
+    "position": [-1.72, 1.5, 1.63],
+    "target": [0, 0, 0],
+    "limits": {
+      "x": [-2.37, 2.37],
+      "y": [0.05, 2.5],
+      "z": [-2.2, 2.2]
+    }
+  },
+
+  "lights": {
+    "envmap": {
+      "paths": [
+        "envmap/px.png",
+        "envmap/nx.png",
+        "envmap/py.png",
+        "envmap/ny.png",
+        "envmap/pz.png",
+        "envmap/nz.png"
+      ],
+      "intensity": 0.5
+    },
+
+    "lightMaps": {
+      "1": "_LightMap1.jpg"
+    },
+
+    "lightMapIntensity": 8,
+
+    "ambientLights": [{ "color": "#ffffff", "intensity": 0.2 }],
+
+    "directionalLights": [
+      {
+        "color": "#646464",
+        "intensity": 0.05,
+        "position": [0, 3, -8],
+        "target": [0, 0, 0]
+      }
+    ]
+  },
+
+  "staticObjects": {
+    "_Baked1": { "texture": "_Baked1.jpg" },
+    "_Baked2": { "texture": "_Baked2.jpg" },
+    "_Baked3": { "texture": "_Baked3.jpg" },
+    "_Baked4": { "texture": "_Baked4.jpg" },
+    "_Baked5": { "texture": "_Baked5.jpg" }
+  },
+
+  "reflectiveSurfaces": {
+    "_Floor": {
+      "lightMap": "1",
+      "materialSet": "floor"
+    },
+    "_Wall0": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    },
+    "_Wall1": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    },
+    "_Wall2": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    }
+  },
+
+  "nonReflectiveSurfaces": {
+    "_Ceiling": {
+      "lightMap": "1"
+    }
+  }
+}

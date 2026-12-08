@@ -1,0 +1,109 @@
+{
+  "name": "living-room",
+
+  "directory": "rooms/living-room",
+
+  "model": "model.glb",
+
+  "renderer": {
+    "toneMapping": 3,
+    "toneMappingExposure": 1.4,
+    "background": "#ffffff"
+  },
+
+  "camera": {
+    "position": [-4, 1.5, -8],
+    "target": [0, 0, 0],
+    "limits": {
+      "x": [-5.62, 5.25],
+      "y": [0.05, 2.5],
+      "z": [-8.47, -4.08]
+    }
+  },
+
+  "lights": {
+    "envmap": {
+      "paths": [
+        "envmap/px.png",
+        "envmap/nx.png",
+        "envmap/py.png",
+        "envmap/ny.png",
+        "envmap/pz.png",
+        "envmap/nz.png"
+      ],
+      "intensity": 0.4
+    },
+
+    "lightMaps": {
+      "1": "_LightMap1.jpg",
+      "2": "_LightMap2.jpg"
+    },
+
+    "lightMapIntensity": 5,
+
+    "ambientLights": [{ "color": "#ffffff", "intensity": 0.2 }],
+
+    "directionalLights": [
+      {
+        "color": "#ffffff",
+        "intensity": 0.02,
+        "position": [8, 1, 0],
+        "target": [0, 0, 0]
+      }
+    ]
+  },
+
+  "staticObjects": {
+    "_Baked1": { "texture": "_Baked1.jpg" },
+    "_Baked2": { "texture": "_Baked2.jpg" },
+    "_Baked3": { "texture": "_Baked3.jpg" },
+    "_Baked4": { "texture": "_Baked4.jpg" },
+    "_Background": { "texture": "_Background.jpg" },
+    "_Light": { "color": "#fff4e6" }
+  },
+
+  "reflectiveSurfaces": {
+    "_Floor": {
+      "lightMap": "1",
+      "materialSet": "floor"
+    },
+    "_Wall0": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    },
+    "_Wall1": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    },
+    "_Wall2": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    },
+    "_Wall3": {
+      "lightMap": "2",
+      "materialSet": "wall"
+    },
+    "_Wall4": {
+      "lightMap": "2",
+      "materialSet": "wall"
+    },
+    "_Wall5": {
+      "lightMap": "2",
+      "materialSet": "wall"
+    },
+    "_Wall6": {
+      "lightMap": "1",
+      "materialSet": "wall"
+    },
+    "_Table": {
+      "lightMap": "1",
+      "materialSet": "table"
+    }
+  },
+
+  "nonReflectiveSurfaces": {
+    "_Ceiling": {
+      "lightMap": "2"
+    }
+  }
+}
